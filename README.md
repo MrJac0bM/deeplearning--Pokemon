@@ -41,5 +41,3 @@ python server.py --project . --port 8765
 ```
 
 Abre [http://127.0.0.1:8765](http://127.0.0.1:8765) para subir una imagen. Detén el servidor con `Ctrl+C`. La opción `--project .` es necesaria porque el valor predeterminado de `server.py` apunta a otra carpeta.
-
-**Nota:** `python/ejecutar.py` inicia el entrenamiento y la evaluación, pero requiere `datos/` con el conjunto de imágenes y el manifiesto auditado; esa carpeta no está publicada en este repositorio.
